@@ -311,12 +311,3 @@ Example cart add payload: `{"productId":"<MongoDB product ID>","quantity":1}`. U
 - Free-tier hosting and in-memory rate-limit counters are not suitable for a large multi-instance store without further hardening. An actual commercial deployment should add shared rate-limit storage, security monitoring, backups, verified pricing/tax policy, email flows and stricter administrative audit logging.
 - Product images and the main banner are original AI-generated demo photography, optimized into bundled WebP images; no external image service is required.
 
-## Assignment submission checklist
-
-- [ ] Run local and deployed shopping flow.
-- [ ] Check signup, login, cart persistence and order summary.
-- [ ] Verify customer cannot access admin API/dashboard.
-- [ ] Confirm GitHub README and lockfile present.
-- [ ] Ensure GitHub repository contains no real secrets.
-- [ ] Submit deployed HTTPS URL and GitHub repository link before deadline.
-- [ ] If admin access is requested, provide a temporary password privately, not in README or repository, and change/disable it after review.
